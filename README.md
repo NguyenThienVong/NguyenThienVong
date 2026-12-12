@@ -25,7 +25,7 @@
 
 ### ✅ Hands-on (used in projects)
 
-<div align="center">
+<div align="right">
 
 <table>
   <tr>
@@ -39,7 +39,7 @@
 
 <table>
   <tr>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="48" height="48" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
     <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="48" height="48" alt="Git"/><br/><sub><b>Git</b></sub></td>
     <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="48" height="48" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
     <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="48" height="48" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
@@ -48,20 +48,20 @@
 
 </div>
 
-<p align="center">
+<p align="right">
   <code>SQL</code> · <code>SQLAlchemy</code> · <code>REST API</code> · <code>JSON</code> · <code>CSV</code> · <code>Relational databases</code>
 </p>
 
 ### 📚 Currently learning (not yet used in a finished project)
 
-<div align="center">
+<div align="right">
 
 <table>
   <tr>
     <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg" width="48" height="48" alt="Airflow"/><br/><sub><b>Airflow</b></sub></td>
     <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" width="48" height="48" alt="Spark"/><br/><sub><b>Spark</b></sub></td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" width="48" height="48" alt="Kafka"/><br/><sub><b>Kafka</b></sub></td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="AWS"/><br/><sub><b>AWS</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/apachekafka/9E9E9E" width="48" height="48" alt="Kafka"/><br/><sub><b>Kafka</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/amazons3/569A31" width="48" height="48" alt="AWS S3"/><br/><sub><b>AWS S3</b></sub></td>
   </tr>
 </table>
 
@@ -74,8 +74,8 @@
 
 </div>
 
-<p align="center">
-  <code>dbt</code> · <code>Data Warehouse &amp; Dimensional Modeling</code> · <code>AWS S3</code>
+<p align="right">
+  <code>dbt</code> · <code>Data Warehouse &amp; Dimensional Modeling</code>
 </p>
 
 ---
