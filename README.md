@@ -1,205 +1,101 @@
 <h1 align="center">Hi 👋, I'm Nguyen Thien Vong</h1>
 
 <h3 align="center">
-  Aspiring Data Engineer | Python | SQL | ETL/ELT | Data Pipelines
+  🚀 Aspiring Data Engineer · ☕ Java Backend Background · 🐍 Python · 🗄️ SQL · 🔄 ETL
 </h3>
 
 <p align="center">
-  Building practical Data Engineering projects with Python, SQL,
-  ETL/ELT, Data Warehousing, Batch & Real-time Data Pipelines.
+  I build small, end-to-end data pipelines: collect data, clean and validate it,
+  load it into a database, and make sure the result is correct.
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎯 Aspiring **Data Engineer**
-* ☕ Background in **Java Backend Development**
-* 🐍 Building data pipelines with **Python**
-* 🗄️ Working with **SQL, PostgreSQL, SQL Server**
-* 🔄 Practicing **ETL / ELT, Data Transformation & Data Migration**
-* 🏗️ Learning **Data Warehouse & Dimensional Modeling**
-* ⚙️ Learning **Apache Airflow & dbt** for workflow orchestration
-* ⚡ Exploring **Apache Spark / PySpark** for distributed data processing
-* 📡 Exploring **Apache Kafka & Real-time Data Streaming**
-* 🐳 Using **Docker & Linux** for data environments
-* ☁️ Exploring **AWS & Cloud Data Engineering**
-* 📚 Building hands-on projects to grow as a Data Engineer
+- ☕ Backend developer (Java) moving into **Data Engineering**
+- 🔄 Writing ETL pipelines in **Python** and **SQL** (PostgreSQL, SQL Server)
+- ✅ Focused on **data quality**: schema checks, row-count reconciliation, duplicate and missing-record checks
+- 🐳 Using **Git**, **Linux** and **Docker** in my day-to-day workflow
+- 🤖 Using AI tools to learn and write code, and verifying what they produce before I use it
 
 ---
 
-## 🛠️ Data Engineering Stack
+## 🛠️ Tech Stack
 
-### 🐍 Programming & Data Processing
+### ✅ Hands-on (used in projects)
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" width="45" height="45" alt="Apache Spark"/>
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></td>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java"/><br/><sub><b>Java</b></sub></td>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/><br/><sub><b>Pandas</b></sub></td>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="110"><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="48" height="48" alt="SQL Server"/><br/><sub><b>SQL Server</b></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="48" height="48" alt="Git"/><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="48" height="48" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="48" height="48" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
+  </tr>
+</table>
+
+</div>
+
+<p align="center">
+  <code>SQL</code> · <code>SQLAlchemy</code> · <code>REST API</code> · <code>JSON</code> · <code>CSV</code> · <code>Relational databases</code>
 </p>
 
-`Python` · `Java` · `Pandas` · `PySpark` · `Apache Spark`
+### 📚 Currently learning (not yet used in a finished project)
 
-### 🗄️ SQL & Databases
+<div align="center">
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" height="45" alt="PostgreSQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45" alt="MySQL"/>
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="45" height="45" alt="SQL Server"/>
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg" width="48" height="48" alt="Airflow"/><br/><sub><b>Airflow</b></sub></td>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" width="48" height="48" alt="Spark"/><br/><sub><b>Spark</b></sub></td>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" width="48" height="48" alt="Kafka"/><br/><sub><b>Kafka</b></sub></td>
+    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="AWS"/><br/><sub><b>AWS</b></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/snowflake/29B5E8" width="48" height="48" alt="Snowflake"/><br/><sub><b>Snowflake</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/databricks/FF3621" width="48" height="48" alt="Databricks"/><br/><sub><b>Databricks</b></sub></td>
+  </tr>
+</table>
+
+</div>
+
+<p align="center">
+  <code>dbt</code> · <code>Data Warehouse &amp; Dimensional Modeling</code> · <code>AWS S3</code>
 </p>
 
-`SQL` · `PostgreSQL` · `SQL Server` · `MySQL`
+---
 
-### 🔄 Data Engineering
+## 📂 Projects
 
-`ETL` · `ELT` · `Data Pipelines` · `Data Migration`
-`Data Cleaning` · `Data Transformation` · `Data Quality`
-`Data Warehouse` · `Star Schema` · `Dimensional Modeling`
-
-### ⚙️ Orchestration & Data Tools
-
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg" width="45" height="45" alt="Apache Airflow"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45" height="45" alt="Docker"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
-</p>
-
-`Apache Airflow` · `dbt` · `Docker` · `Git` · `Linux`
-
-### 📡 Real-time Data Engineering
-
-`Apache Kafka` · `Kafka Producers / Consumers`
-`Real-time Data Streaming` · `Event-driven Pipelines`
-`Stream Processing` · `Kafka → Spark`
-
-### ⚡ Big Data
-
-`Apache Spark` · `PySpark` · `Distributed Data Processing`
-`Batch Processing` · `Stream Processing`
-
-### ☁️ Cloud
-
-`AWS` · `Amazon S3` · `EC2` · `Cloud Data Engineering`
-
-### 🌐 Data Sources
-
-`REST API` · `JSON` · `CSV` · `Relational Databases`
+My work is in my pinned repositories below. Feel free to take a look. 👇
 
 ---
 
-## 📂 Featured Projects
+## 🎯 Currently Focusing On
 
-### 🔄 SQL Server → PostgreSQL Data Migration Pipeline
-
-Python-based ETL pipeline for migrating and validating data between SQL Server and PostgreSQL.
-
-**Tech Stack:**
-`Python` `Pandas` `SQL Server` `PostgreSQL` `SQL` `Git`
-
----
-
-### 🌐 API → Data Lake Pipeline
-
-Building a pipeline that collects data from REST APIs, processes raw data, and stores data for downstream analysis.
-
-**Tech Stack:**
-`Python` `REST API` `JSON` `AWS S3` `Pandas`
-
-**Status:** 🚧 Learning / Building
-
----
-
-### ⚙️ ETL Pipeline with Apache Airflow
-
-Building and orchestrating ETL workflows with scheduling, task dependencies, logging, and monitoring.
-
-**Tech Stack:**
-`Python` `Apache Airflow` `PostgreSQL` `Docker`
-
-**Status:** 🚧 Currently Learning
-
----
-
-### 📡 Real-time Data Pipeline with Kafka
-
-Learning to build real-time data pipelines using Kafka Producers and Consumers, with stream processing for continuously arriving data.
-
-**Pipeline:**
-
-```text
-Data Source
-    ↓
-Kafka Producer
-    ↓
-Apache Kafka
-    ↓
-Kafka Consumer
-    ↓
-Spark / PySpark
-    ↓
-Data Lake / Data Warehouse
-```
-
-**Tech Stack:**
-`Python` `Apache Kafka` `PySpark` `Docker`
-
-**Status:** 🚧 Currently Learning
-
----
-
-## 📚 Data Engineering Roadmap
-
-```text
-Python + SQL
-      ↓
-Pandas + Data Processing
-      ↓
-ETL / ELT
-      ↓
-Data Quality
-      ↓
-Data Warehouse
-      ↓
-Airflow + dbt
-      ↓
-Docker + Linux
-      ↓
-Kafka + Real-time Streaming
-      ↓
-Spark + PySpark
-      ↓
-AWS / Cloud
-      ↓
-Advanced Data Engineering
-```
-
----
-
-## 🎯 Current Focus
-
-```text
-✓ Python
-✓ SQL
-✓ ETL / ELT
-✓ PostgreSQL
-✓ SQL Server
-✓ Data Migration
-✓ Data Quality
-✓ Data Warehouse
-
-→ Apache Airflow
-→ dbt
-→ Apache Kafka
-→ Real-time Data Streaming
-→ PySpark
-→ AWS / S3
-→ Cloud Data Engineering
-```
+- ⚙️ Airflow: scheduling, retries, monitoring
+- 🧱 dbt: tested models from raw data to marts
+- 🔍 SQL: window functions, query optimization
+- ⚡ Spark and 📡 Kafka fundamentals
+- ❄️ Snowflake and 🔶 Databricks (cloud data platforms)
 
 ---
 
 <p align="center">
-  <i>From Backend Development to Data Engineering — Building, Learning, and Growing.</i>
+  <i>From backend development to data engineering: building, learning, growing. 🌱</i>
 </p>
