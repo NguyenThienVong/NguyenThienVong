@@ -25,7 +25,7 @@
 
 ### ✅ Hands-on (used in projects)
 
-<div align="right">
+<div align="left">
 
 <table>
   <tr>
@@ -48,13 +48,13 @@
 
 </div>
 
-<p align="right">
+<p align="left">
   <code>SQL</code> · <code>SQLAlchemy</code> · <code>REST API</code> · <code>JSON</code> · <code>CSV</code> · <code>Relational databases</code>
 </p>
 
 ### 📚 Currently learning (not yet used in a finished project)
 
-<div align="right">
+<div align="left">
 
 <table>
   <tr>
@@ -74,7 +74,7 @@
 
 </div>
 
-<p align="right">
+<p align="left">
   <code>dbt</code> · <code>Data Warehouse &amp; Dimensional Modeling</code>
 </p>
 
